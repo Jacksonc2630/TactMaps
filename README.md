@@ -26,3 +26,7 @@ Supply an ASCII PBM file (P1), where 1 is black. The simulator divides the whole
 Run `python -m unittest -v` for the fixtures and command-line tests. Run `python soak_test.py --seconds 1200` to compare random images with an independent per-pixel tally for twenty minutes. Use `--seed` to repeat a sequence.
 
 This is a software simulation. It does not drive physical pins or establish what a person can recognize by touch. The next experiment is to compare thin lines and narrow openings at several resolutions before choosing hardware.
+
+## Run the browser demo
+
+From the repository root, run `python -m http.server 8000` and open [the demo](http://localhost:8000/browser/). Run `node --test` from the same folder to check the browser logic.
