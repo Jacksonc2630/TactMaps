@@ -1,0 +1,7 @@
+#pbm { width:100%; max-width:100%; margin:.5rem 0; padding:.7rem; resize:vertical; font:1rem/1.35 var(--mono); }
+#pin-form input[type=number] { width:6rem; padding:.3rem; }
+#pins { max-width:100%; height:auto; margin:.7rem 0; vertical-align:top; border:1px solid var(--line); }
+#ascii,#matrix { max-width:100%; overflow:auto; font:1rem/1.2 var(--mono); padding:.8rem; background:var(--soft); }
+#matrix { white-space:pre-wrap; overflow-wrap:anywhere; }
+#simulator details { margin-top:1rem; }
+#simulator summary { cursor:pointer; }
